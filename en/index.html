@@ -320,7 +320,26 @@ footer{padding:50px 0 34px;background:#fff}
 .lang-switch:hover{background:#f8f5eb}
 @media(max-width:900px){.nav{gap:12px}.lang-switch{margin-left:auto}.menu-btn{flex:none}.brand{flex:none}}
 @media(max-width:370px){.brand img{width:170px}}
-.english-poster-note{max-width:740px;color:#525e70;line-height:1.7;font-size:15px;margin:18px 0 0;}.english-series-note{font-size:13px;color:#667181;margin:14px 0 20px;line-height:1.6;}</style>
+.english-poster-note{max-width:740px;color:#525e70;line-height:1.7;font-size:15px;margin:18px 0 0;}.english-series-note{font-size:13px;color:#667181;margin:14px 0 20px;line-height:1.6;}
+/* December 2026: a quiet thank-you in place of the expired November appeal. */
+.vv-thanks{background:#f7f4ee;padding:80px 0;border-bottom:1px solid var(--line)}
+.vv-thanks-inner{display:grid;grid-template-columns:minmax(160px,.72fr) minmax(0,1.65fr);gap:76px;align-items:start}
+.vv-thanks .section-index{margin-top:8px}
+.vv-thanks-date{margin:0 0 14px;color:var(--gold);font-size:12px;line-height:1.3;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+.vv-thanks h2{max-width:760px;margin:0 0 24px;font-family:Georgia,'Times New Roman',serif;color:var(--navy);font-size:clamp(35px,4.35vw,58px);font-weight:400;line-height:1.12}
+.vv-thanks p{max-width:765px;margin:0 0 14px;color:#586172;font-size:clamp(16px,1.55vw,19px);line-height:1.78}
+.vv-thanks .vv-thanks-close{color:var(--navy);font-weight:650;margin-top:20px}
+#leukemia-jednoducho{scroll-margin-top:96px}
+.links .series-nav-link{color:var(--navy);border-bottom-color:var(--gold)}
+@media (max-width:740px){.vv-thanks{padding:64px 0}.vv-thanks-inner{grid-template-columns:1fr;gap:22px}.vv-thanks h2{font-size:clamp(36px,8vw,48px)}}
+/* Ensure a six-link header has room: use the existing accessible menu on medium screens. */
+@media (min-width:901px) and (max-width:1280px){
+ .nav{gap:12px}.nav .links,.nav .nav-cta{display:none}.nav .menu-btn{display:block}.nav .lang-switch{margin-left:auto}
+ .nav.open{height:auto;align-items:flex-start;padding:18px 0}.nav.open .brand{padding-top:7px}
+ .nav.open .links{display:flex;position:absolute;left:0;right:0;top:75px;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:12px 18px 22px;border-bottom:1px solid var(--line)}
+ .nav.open .links a{width:100%;padding:14px 0;border:0;border-bottom:1px solid #f0f0ed}
+}
+</style>
 <link href="https://viavictoria.eu/en/" rel="canonical"/><link href="https://viavictoria.eu/" hreflang="sk" rel="alternate"/><link href="https://viavictoria.eu/en/" hreflang="en" rel="alternate"/><link href="https://viavictoria.eu/" hreflang="x-default" rel="alternate"/><meta content="Via Victoria is a Slovak civic association turning personal experience into practical support. Learn about our projects, community and ways to help." name="description"/><style>
 /* Via Victoria EN news layout - November campaign and Christmas archive */
 #aktualne{background:#f7f4ee;color:#001749}
@@ -365,6 +384,7 @@ footer{padding:50px 0 34px;background:#fff}
 <nav aria-label="Hlavná navigácia" class="links">
 <a href="#pribeh">About us</a>
 <a href="#skusenosti">Our experience</a>
+<a href="#leukemia-jednoducho" class="series-nav-link">Leukaemia series</a>
 <a href="#pomahame">What we do</a>
 <a href="#pomoct">How to help</a>
 <a href="#kontakt">Contact</a>
@@ -398,33 +418,16 @@ footer{padding:50px 0 34px;background:#fff}
 <div class="intro-item"><strong>About us</strong><span>We are a small team. We do much of the work ourselves, and Via Victoria continues to grow and take shape with us.</span></div>
 </div>
 </section>
-<section class="section current-action" id="aktualne">
-<div class="container">
-<div class="vv-news-feature">
-<div class="section-index">News</div>
-<div class="vv-news-main">
-<div class="vv-news-date">3 November 2026</div>
-<h2>November challenge – St. Nicholas gifts for children on the paediatric oncology ward</h2>
-<div class="vv-news-poster"><img alt="Snowball of Kindness — Via Victoria November fundraising campaign" loading="lazy" src="../assets/snowball_en.webp"/></div>
-<p class="vv-news-lead">Join our Snowball of Kindness. Donate at least €1, share the challenge with two people and encourage them to do the same. Together, small contributions can bring moments of joy to children receiving oncology treatment.</p>
-<div aria-label="Bank transfer details" class="vv-donate-bank">
-<span class="vv-bank-label">Donate by bank transfer — Via Victoria</span>
-<div class="vv-bank-inline"><code>SK88 1100 0000 0029 4329 7371</code><button class="vv-copy-iban" onclick="(async function(b){var v='SK8811000000002943297371';try{await navigator.clipboard.writeText(v);b.textContent='Copied!';}catch(e){var t=document.createElement('textarea');t.value=v;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();b.textContent='Copied!';}})(this)" type="button">Copy IBAN</button></div>
-<small>Payment reference: Donation to Via Victoria (optional)</small>
-</div>
-</div>
-</div>
-<div class="vv-previous-news">
-<div class="vv-news-archive-label">Previous updates</div>
-<details class="vv-news-history">
-<summary><span><small>31 October 2026</small><strong>A little Christmas cheer, away from home.</strong></span><span aria-hidden="true" class="vv-expander-symbol">+</span></summary>
-<div class="vv-news-history-body">
-<p>We are continuing our Christmas tradition of helping children receiving oncology care with small gifts, treats and moments of joy. If you would like to donate a new gift or arrange delivery, please contact us.</p>
-<img alt="Via Victoria Christmas appeal in English — gifts for children receiving oncology treatment" loading="lazy" src="../assets/christmas_en.webp"/>
-<div class="vv-donate-bank"><span class="vv-bank-label">Bank transfer — Via Victoria</span><div class="vv-bank-inline"><code>SK88 1100 0000 0029 4329 7371</code><button class="vv-copy-iban" onclick="(async function(b){var v='SK8811000000002943297371';try{await navigator.clipboard.writeText(v);b.textContent='Copied!';}catch(e){var t=document.createElement('textarea');t.value=v;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();b.textContent='Copied!';}})(this)" type="button">Copy IBAN</button></div></div>
-</div>
-</details>
-</div>
+<section class="section vv-thanks" id="aktualne" aria-labelledby="vv-thanks-title">
+<div class="container vv-thanks-inner">
+  <div class="section-index">Thank you</div>
+  <div>
+    <p class="vv-thanks-date">St. Nicholas Day 2026</p>
+    <h2 id="vv-thanks-title">Together, we brought joy to children.</h2>
+    <p>Thanks to your gifts and support, we were able to give presents to some of the youngest patients on the oncology and haematology ward in Bratislava.</p>
+    <p>We are grateful to everyone who donated, contributed a gift or shared our November campaign.</p>
+    <p class="vv-thanks-close">Even a small gesture can bring great joy. Thank you for being part of it.</p>
+  </div>
 </div>
 </section>
 <section class="section" id="pribeh">
@@ -455,7 +458,7 @@ footer{padding:50px 0 34px;background:#fff}
 </div>
 </div>
 <div class="light-accordion experience-accordion">
-<details class="light-item">
+<details class="light-item" id="leukemia-jednoducho">
 <summary><div class="light-copy"><h3>Leukaemia, explained simply</h3><p>A subject we know from personal experience. Here you can explore straightforward explanations of terms we encountered as parents.</p></div></summary>
 <div class="light-content">
 <p style="margin:0 0 22px;color:#56606e;font-size:15px;line-height:1.75"><strong style="color:var(--navy)">This is not the main focus of Via Victoria.</strong> It is one part of our experience. We created the series around questions and medical terms we worked to understand ourselves, so we could explain them to our family in simple language.</p>
@@ -697,6 +700,22 @@ footer{padding:50px 0 34px;background:#fff}
   nav.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{
     nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); btn.textContent='☰';
   }));
+
+  // Direct menu link opens the original series accordion, including on mobile.
+  const series=document.getElementById('leukemia-jednoducho');
+  if(series){
+    const showSeries=()=>{
+      series.open=true;
+      requestAnimationFrame(()=>series.scrollIntoView({behavior:'smooth',block:'start'}));
+    };
+    document.querySelectorAll('a[href="#leukemia-jednoducho"]').forEach(link=>{
+      link.addEventListener('click',showSeries);
+    });
+    if(window.location.hash==='#leukemia-jednoducho'){
+      series.open=true;
+      window.addEventListener('load',()=>series.scrollIntoView({block:'start'}),{once:true});
+    }
+  }
 })();
 </script>
 </body>
