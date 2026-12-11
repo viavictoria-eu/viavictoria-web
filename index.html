@@ -404,6 +404,26 @@ footer{padding:50px 0 34px;background:#fff}
  .nav.open .links{display:flex;position:absolute;left:0;right:0;top:75px;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:12px 18px 22px;border-bottom:1px solid var(--line)}
  .nav.open .links a{width:100%;padding:14px 0;border:0;border-bottom:1px solid #f0f0ed}
 }
+
+/* Via Victoria: chronological news browser and personal story callout */
+.vv-news {background:#f8f6f1;}
+.vv-news-grid {display:grid;grid-template-columns: minmax(180px, 0.85fr) minmax(0,1.7fr); gap:clamp(34px,6vw,105px);align-items:start;}
+.vv-news-eyebrow {color:#b48e36;letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:750;}
+.vv-news-card {min-width:0;}
+.vv-news-card .vv-news-date {font-size:12px;letter-spacing:.15em;font-weight:750;text-transform:uppercase;color:#b48e36;margin:0 0 16px;}
+.vv-news-card h2 {max-width:780px;margin:0 0 23px;}
+.vv-news-card p {color:#59616a;line-height:1.75;max-width:770px;margin:0 0 14px;}
+.vv-news-card p.vv-news-close{font-family:Georgia,serif;font-size:clamp(18px,2vw,24px);color:#001749;}
+.vv-news-poster {display:block;width:min(470px,100%);height:auto;margin:26px auto 16px;box-shadow:0 16px 35px rgba(0,20,60,.09);}
+.vv-news-controls {display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:35px;padding-top:20px;border-top:1px solid #ddd8cb;}
+.vv-news-nav {display:inline-flex;align-items:center;gap:9px;font:inherit;font-weight:700;background:transparent;color:#001749;border:1px solid #c9b991;padding:10px 14px;cursor:pointer;min-height:44px;}
+.vv-news-nav:hover:not(:disabled), .vv-news-nav:focus-visible {background:#ede6d7;outline-offset:3px;}
+.vv-news-nav:disabled {opacity:.28;cursor:default;}
+.vv-news-counter {font-size:13px;color:#686e73;white-space:nowrap;}
+.vv-story-personal {display:block;margin:27px 0 0;padding:24px 0 0;border-top:1px solid #d5bd79;font-family:Georgia,'Times New Roman',serif;color:#001749;font-size:clamp(24px,2.4vw,36px);line-height:1.25;font-weight:600;}
+.vv-news-poster-caption {font-size:13px;text-align:center;color:#71737a;}
+@media (max-width:760px){.vv-news-grid{grid-template-columns:1fr;gap:22px}.vv-news-card h2{font-size:clamp(30px,8vw,48px)}.vv-story-personal{font-size:clamp(25px,7vw,34px)}.vv-news-nav{font-size:13px;padding:10px}}
+
 </style>
 <link rel="canonical" href="https://viavictoria.eu/"/>
 <link rel="alternate" hreflang="sk" href="https://viavictoria.eu/"/>
@@ -455,18 +475,7 @@ footer{padding:50px 0 34px;background:#fff}
 </div>
 </section>
 <!-- AKTUALITY: najnovšia výzva + archív predchádzajúcich aktivít -->
-<section class="section vv-thanks" id="aktualne" aria-labelledby="vv-thanks-title">
-<div class="container vv-thanks-inner">
-  <div class="section-index">Poďakovanie</div>
-  <div>
-    <p class="vv-thanks-date">Mikuláš 2026</p>
-    <h2 id="vv-thanks-title">Vďaka vám sme mohli potešiť deti.</h2>
-    <p>Vďaka vašim darčekom a podpore sa nám podarilo obdarovať najmenších pacientov na oddelení onkológie a hematológie v Bratislave.</p>
-    <p>Ďakujeme každému, kto prispel, venoval darček alebo našu novembrovú výzvu posunul ďalej.</p>
-    <p class="vv-thanks-close">Aj malé gesto môže priniesť veľkú radosť. Ďakujeme, že pomáhate s nami.</p>
-  </div>
-</div>
-</section>
+<section class="section vv-news" id="aktualne" aria-label="Aktuality Via Victoria"><div class="container vv-news-grid"><div><div class="section-index vv-news-eyebrow">Aktuality</div><p style="margin-top:24px;color:#686e73;line-height:1.7">Naše aktivity a poďakovania</p></div><div class="vv-news-card" id="vv-news-card" aria-live="polite"><article class="vv-news-entry" data-news-index="0"><p class="vv-news-date">DECEMBER 2026</p><h2>Vďaka vám sme mohli potešiť deti.</h2><p>Vďaka vašim darčekom a podpore sa nám podarilo obdarovať najmenších pacientov na oddelení onkológie a hematológie v Bratislave.</p><p>Ďakujeme každému, kto prispel, venoval darček alebo našu novembrovú výzvu posunul ďalej.</p><p>Aj malé gesto môže priniesť veľkú radosť. Ďakujeme, že pomáhate s nami.</p></article><article class="vv-news-entry" data-news-index="1" hidden><p class="vv-news-date">NOVEMBER 2026</p><h2>Snehová guľa dobra – novembrová výzva</h2><p>V novembri sme spustili výzvu, v ktorej sa aj malý príspevok a zdieľanie s ďalšími ľuďmi mohli premeniť na spoločnú pomoc deťom na detskej onkológii.</p><p>Výzva je ukončená. Ďakujeme všetkým, ktorí sa zapojili.</p><img class="vv-news-poster" src="assets/november_2026_snowball.webp" alt="Snehová guľa dobra – novembrová výzva" loading="lazy"></article><article class="vv-news-entry" data-news-index="2" hidden><p class="vv-news-date">OKTÓBER 2026</p><h2>Kúsok Vianoc tam, kde chýba domov.</h2><p>Naša skoršia výzva na podporu detí na detskej onkológii prostredníctvom darčekov, sladkostí a finančných darov.</p><p>Aj táto výzva je už ukončená a zostáva v našej histórii.</p><img class="vv-news-poster" src="assets/october_2026_christmas.webp" alt="Kúsok Vianoc tam, kde chýba domov" loading="lazy"></article><nav class="vv-news-controls" aria-label="Aktuality Via Victoria"><button type="button" class="vv-news-nav" id="vv-news-older">← Staršia</button><span class="vv-news-counter" id="vv-news-counter">1 / 3</span><button type="button" class="vv-news-nav" id="vv-news-newer" disabled>Novšia →</button></nav></div></div></section>
 <section class="section" id="pribeh">
 <div class="container">
 <div class="section-head">
@@ -474,7 +483,7 @@ footer{padding:50px 0 34px;background:#fff}
 <div><h2>Začali sme malou pomocou.</h2></div>
 </div>
 <div class="story">
-<div class="story-quote">Via Victoria vznikla v predvianočnom období 2025 z jednoduchej myšlienky — pomôcť tam, kde to má konkrétny význam.</div>
+<div class="story-quote">Via Victoria vznikla v predvianočnom období 2025 z jednoduchej myšlienky — pomôcť tam, kde to má konkrétny význam.<span class="vv-story-personal">Kto sme? V prvom rade sme rodičia malej statočnej Viktorky!</span></div>
 <div class="story-copy">
 <p>Jedným z našich prvých krokov boli mikulášske balíčky pre deti. Bola to malá vec, ale práve na nej sme si uvedomili, že aj jednoduchá pomoc môže niekomu priniesť radosť a nám ukázať smer, ktorým chceme pokračovať. Tento rok chceme v tejto tradícii pokračovať.</p>
 <p>Náš tím nie je veľký. Mnohé veci si robíme sami — web, projekty, administratívu, účtovníctvo, komunikáciu s úradmi či firmami. Učíme sa za pochodu a Via Victoria sa spolu s nami stále formuje.</p>
@@ -767,5 +776,23 @@ footer{padding:50px 0 34px;background:#fff}
   }
 })();
 </script>
+
+<script>
+(function(){
+  const root=document.getElementById('vv-news-card'); if(!root)return;
+  const entries=[...root.querySelectorAll('.vv-news-entry')];
+  const older=document.getElementById('vv-news-older'), newer=document.getElementById('vv-news-newer'), count=document.getElementById('vv-news-counter');
+  let current=0;
+  function show(n){ current=Math.max(0,Math.min(entries.length-1,n));
+    entries.forEach((entry,i)=>{entry.hidden=i!==current;entry.style.display=i===current?'':'none';});
+    older.disabled=current===entries.length-1;newer.disabled=current===0;
+    count.textContent=(current+1)+' / '+entries.length;
+  }
+  older.addEventListener('click',()=>show(current+1));
+  newer.addEventListener('click',()=>show(current-1));
+  show(0);
+})();
+</script>
+
 </body>
 </html>
