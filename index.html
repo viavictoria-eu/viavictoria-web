@@ -472,7 +472,31 @@ footer{padding:50px 0 34px;background:#fff}
 .vv-story-photo img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;border-radius:4px;}
 .vv-footer-priority{margin:18px 0 0;font-size:13px;opacity:.85;}
 @media (max-width:680px){.vv-campaign-disclosure{margin:14px 0 20px;font-size:14px}.vv-donation-purpose{padding:16px}.vv-story-photo img{max-height:none;object-fit:contain}}
-</style></head>
+</style><style>
+/* Via Victoria - live donation tracker */
+#vv-live-fund{background:#fbf9f4;color:#001749;padding:72px 0;border-top:1px solid #eee8dc;border-bottom:1px solid #eee8dc}
+#vv-live-fund .vv-fund-wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+#vv-live-fund .vv-fund-kicker{font-size:13px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#b89235;margin-bottom:12px}
+#vv-live-fund .vv-fund-heading{font-family:Georgia,serif;font-size:clamp(34px,4vw,58px);line-height:1.13;font-weight:400;margin:0 0 16px}
+#vv-live-fund .vv-fund-desc{font-size:17px;line-height:1.65;color:#4e5867;max-width:760px;margin:0 0 30px}
+#vv-live-fund .vv-fund-panel{background:white;border:1px solid #e8dfcd;border-radius:16px;padding:clamp(20px,3vw,34px);box-shadow:0 12px 32px rgba(0,23,73,.035)}
+#vv-live-fund .vv-fund-top{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:26px}
+#vv-live-fund .vv-fund-label{color:#5f6570;font-size:15px;margin-bottom:6px}
+#vv-live-fund .vv-fund-amount{font-size:clamp(36px,5vw,58px);font-weight:750;color:#001749;line-height:1.1;font-variant-numeric:tabular-nums}
+#vv-live-fund .vv-fund-target{font-weight:650;font-size:17px;color:#001749}
+#vv-live-fund .vv-fund-step-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#vv-live-fund .vv-fund-step{min-width:0}
+#vv-live-fund .vv-fund-bar{height:16px;background:#eceef1;border-radius:5px;overflow:hidden}
+#vv-live-fund .vv-fund-fill{height:100%;width:0;background:#c9a148;transition:width .5s ease}
+#vv-live-fund .vv-fund-step-title{font-size:14px;font-weight:700;margin:11px 0 2px}
+#vv-live-fund .vv-fund-step-value{font-size:13px;color:#667080}
+#vv-live-fund .vv-fund-meta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;padding-top:18px;border-top:1px solid #eee8dc;font-size:13px;color:#626a77}
+#vv-live-fund .vv-fund-meta button{cursor:pointer;background:white;border:1px solid #d5c7ac;border-radius:6px;padding:7px 12px;color:#001749;font:inherit}
+#vv-live-fund .vv-fund-state{font-size:15px;color:#656b75}
+#vv-live-fund .vv-fund-note{font-size:14px;color:#606979;line-height:1.6;margin:20px 0 0}
+@media(max-width:600px){#vv-live-fund{padding:48px 0}#vv-live-fund .vv-fund-wrap{padding:0 20px}#vv-live-fund .vv-fund-step-grid{gap:5px}#vv-live-fund .vv-fund-step-title{font-size:12px}#vv-live-fund .vv-fund-step-value{font-size:11px}#vv-live-fund .vv-fund-bar{height:12px}}
+</style>
+</head>
 <body>
 <header>
 <div class="container nav" id="nav">
@@ -602,6 +626,14 @@ footer{padding:50px 0 34px;background:#fff}
 </div>
 </div>
 </section>
+
+<section id="vv-live-fund" aria-label="Priebeh finančnej pomoci pre Viktorku"><div class="vv-fund-wrap">
+<div class="vv-fund-kicker">POMOC PRE VIKTORKU</div><h2 class="vv-fund-heading">Štyri míľniky. Jeden spoločný cieľ.</h2><p class="vv-fund-desc">Zbierame finančnú pomoc na štyri zostávajúce plánované dávky lieku Revumenib. Každý míľnik predstavuje približne 19 000 €.</p>
+<div class="vv-fund-panel"><div class="vv-fund-top"><div><div class="vv-fund-label">Vyzbierané pre Viktorku</div><div class="vv-fund-amount" id="vv-fund-amount" aria-live="polite">—</div></div><div class="vv-fund-target" id="vv-fund-target">Cieľ: 76 000 €</div></div>
+<div class="vv-fund-step-grid"><div class="vv-fund-step"><div class="vv-fund-bar" role="progressbar" aria-label="Míľnik 1" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-vv-bar="0"><div class="vv-fund-fill" data-vv-fill="0"></div></div><div class="vv-fund-step-title">Míľnik 1</div><div class="vv-fund-step-value">19 000 €</div></div><div class="vv-fund-step"><div class="vv-fund-bar" role="progressbar" aria-label="Míľnik 2" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-vv-bar="1"><div class="vv-fund-fill" data-vv-fill="1"></div></div><div class="vv-fund-step-title">Míľnik 2</div><div class="vv-fund-step-value">19 000 €</div></div><div class="vv-fund-step"><div class="vv-fund-bar" role="progressbar" aria-label="Míľnik 3" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-vv-bar="2"><div class="vv-fund-fill" data-vv-fill="2"></div></div><div class="vv-fund-step-title">Míľnik 3</div><div class="vv-fund-step-value">19 000 €</div></div><div class="vv-fund-step"><div class="vv-fund-bar" role="progressbar" aria-label="Míľnik 4" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-vv-bar="3"><div class="vv-fund-fill" data-vv-fill="3"></div></div><div class="vv-fund-step-title">Míľnik 4</div><div class="vv-fund-step-value">19 000 €</div></div></div><div class="vv-fund-meta"><span id="vv-fund-status" role="status">Načítavam aktuálny stav podpory…</span><button type="button" id="vv-fund-refresh">Obnoviť</button></div></div>
+<p class="vv-fund-note">Prvá z piatich plánovaných dávok je zabezpečovaná samostatne z vlastných zdrojov a sponzorskej pomoci. Uvedená suma je ručne aktualizovaná podľa prijatých darov, nejde o živý zostatok bankového účtu.</p>
+</div></section>
+
 <section class="section support" id="pomoct">
 <div class="container">
 <div class="section-head">
@@ -836,6 +868,70 @@ footer{padding:50px 0 34px;background:#fff}
   older.addEventListener('click',()=>show(current+1));
   newer.addEventListener('click',()=>show(current-1));
   show(0);
+})();
+</script>
+
+<script>
+/* Via Victoria - publicly published WEB_DATA sheet, no API credentials. */
+(function(){
+  'use strict';
+  const baseURL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTbMZwMTcuzyGLZLpb4220OKO6Qqh-CYV9vsCYnYBNJ2Sl-hW2x5wk_gM5B7cpYpikB5jLxa9MPpgdS/pub?gid=0&single=true&output=csv';
+  const amountNode=document.getElementById('vv-fund-amount');
+  if (!amountNode) return;
+  const targetNode=document.getElementById('vv-fund-target');
+  const statusNode=document.getElementById('vv-fund-status');
+  const refreshButton=document.getElementById('vv-fund-refresh');
+  const barElements=[...document.querySelectorAll('#vv-live-fund [data-vv-bar]')];
+  const fills=[...document.querySelectorAll('#vv-live-fund [data-vv-fill]')];
+  const locale='sk-SK';
+  const fmt=new Intl.NumberFormat(locale,{style:'currency',currency:'EUR',maximumFractionDigits:2});
+  const txt={load:'Načítavam aktuálny stav podpory…',fail:'Aktuálnu sumu sa momentálne nepodarilo načítať. Skúste to neskôr.',updated:'Údaje načítané',target:'Cieľ'};
+  let busy=false;
+  function csvRows(s){
+    const rows=[];let row=[],cell='',quote=false;
+    for(let i=0;i<s.length;i++){
+      const c=s[i];
+      if(c==='"') { if(quote&&s[i+1]==='"'){cell+='"';i++;}else quote=!quote; }
+      else if(c===','&&!quote){row.push(cell);cell='';}
+      else if((c==='\n'||c==='\r')&&!quote){ if(c==='\r'&&s[i+1]==='\n')i++;row.push(cell);if(row.some(v=>v.trim()))rows.push(row);row=[];cell=''; }
+      else cell+=c;
+    }
+    row.push(cell);if(row.some(v=>v.trim()))rows.push(row);
+    return rows;
+  }
+  function number(v){
+    let x=String(v??'').replace(/[\s\u00a0\u202f€]/g,'').trim();
+    if(x.includes(',')&&x.includes('.'))x=x.lastIndexOf(',')>x.lastIndexOf('.')?x.replace(/\./g,'').replace(',','.'):x.replace(/,/g,'');
+    else if(x.includes(','))x=x.replace(',','.');
+    const n=Number(x);return Number.isFinite(n)?n:NaN;
+  }
+  async function load(){
+    if(busy)return;busy=true;refreshButton.disabled=true;
+    statusNode.textContent=txt.load;
+    try{
+      const r=await fetch(baseURL+'&_='+Date.now(),{cache:'no-store',redirect:'follow'});
+      if(!r.ok)throw new Error('HTTP '+r.status);
+      const rows=csvRows(await r.text());
+      // Fixed public WEB_DATA structure: rows 2,3,4,5 (index 1..4).
+      if(rows.length<5||!rows[1]||!rows[2]||!rows[3])throw new Error('Missing rows');
+      const raised=number(rows[1][1]),dose=number(rows[2][1]),count=number(rows[3][1]);
+      const target=number(rows[4]?.[1]) || (dose*count);
+      if(!(raised>=0&&dose>0&&count===4&&target>0))throw new Error('Invalid public sheet values');
+      amountNode.textContent=fmt.format(raised);
+      targetNode.textContent=txt.target+': '+fmt.format(target);
+      fills.forEach((f,i)=>{const pc=Math.max(0,Math.min(100,(raised-i*dose)/dose*100));f.style.width=pc+'%';barElements[i].setAttribute('aria-valuenow',String(Math.round(pc)));});
+      statusNode.textContent=txt.updated+': '+new Date().toLocaleString(locale,{dateStyle:'short',timeStyle:'short'});
+    }catch(err){
+      // Do not display a stale or fabricated amount if source fails.
+      amountNode.textContent='—';
+      fills.forEach((f,i)=>{f.style.width='0%';barElements[i].setAttribute('aria-valuenow','0');});
+      statusNode.textContent=txt.fail;
+      if(window.console)console.warn('Via Victoria fundraising tracker:',err);
+    }finally{busy=false;refreshButton.disabled=false;}
+  }
+  refreshButton.addEventListener('click',load);
+  load();setInterval(load,300000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)load();});
 })();
 </script>
 </body>
